@@ -2,6 +2,8 @@
 
 Recurso educativo digital interactivo sobre cuidado ético, bienestar cotidiano, vínculos sensibles y autonomía acompañada en educación infantil. Los conceptos, casos y actividades se adaptaron del guion original, conservado localmente en `docs/`. Las respuestas se usan para dar retroalimentación en pantalla y se descartan al salir de la actividad.
 
+[Abrir en GitHub Pages](https://osber00.github.io/rutinas-de-bienestar/) · [Abrir en Cloudflare Pages](https://rutinas-de-bienestar.pages.dev/)
+
 ## Vista local
 
 Con Node.js 24:
