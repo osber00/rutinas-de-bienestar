@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-28T18:11:34.386Z",
+  "title": "Sistema de diseño: Rutinas de bienestar · CECAR",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Ciruela",
+        "tonalRamp": ["oklch(15% 0.024 312)", "oklch(26% 0.044 312)", "oklch(38% 0.062 312)", "oklch(50% 0.072 312)", "oklch(62% 0.075 312)", "oklch(74% 0.062 312)", "oklch(86% 0.044 312)", "oklch(95% 0.023 312)"]
+      },
+      "primary-deep": {
+        "role": "primary",
+        "displayName": "Ciruela profunda",
+        "tonalRamp": ["oklch(15% 0.018 313)", "oklch(26% 0.032 313)", "oklch(38% 0.045 313)", "oklch(50% 0.053 313)", "oklch(62% 0.055 313)", "oklch(74% 0.045 313)", "oklch(86% 0.032 313)", "oklch(95% 0.016 313)"]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Ciruela al pasar el puntero",
+        "tonalRamp": ["oklch(15% 0.023 313)", "oklch(26% 0.042 313)", "oklch(38% 0.059 313)", "oklch(50% 0.069 313)", "oklch(62% 0.072 313)", "oklch(74% 0.059 313)", "oklch(86% 0.042 313)", "oklch(95% 0.021 313)"]
+      },
+      "selected": {
+        "role": "tertiary",
+        "displayName": "Lavanda de selección",
+        "tonalRamp": ["oklch(15% 0.008 313)", "oklch(26% 0.014 313)", "oklch(38% 0.020 313)", "oklch(50% 0.023 313)", "oklch(62% 0.024 313)", "oklch(74% 0.020 313)", "oklch(86% 0.014 313)", "oklch(95% 0.007 313)"]
+      },
+      "accent": {
+        "role": "secondary",
+        "displayName": "Durazno de acción",
+        "tonalRamp": ["oklch(15% 0.024 47)", "oklch(26% 0.044 47)", "oklch(38% 0.063 47)", "oklch(50% 0.073 47)", "oklch(62% 0.076 47)", "oklch(74% 0.063 47)", "oklch(86% 0.044 47)", "oklch(95% 0.023 47)"]
+      },
+      "accent-hover": {
+        "role": "secondary",
+        "displayName": "Durazno al pasar el puntero",
+        "tonalRamp": ["oklch(15% 0.019 48)", "oklch(26% 0.034 48)", "oklch(38% 0.047 48)", "oklch(50% 0.056 48)", "oklch(62% 0.058 48)", "oklch(74% 0.047 48)", "oklch(86% 0.034 48)", "oklch(95% 0.017 48)"]
+      },
+      "accent-ink": {
+        "role": "secondary",
+        "displayName": "Terracota de numeración",
+        "tonalRamp": ["oklch(15% 0.030 40)", "oklch(26% 0.055 40)", "oklch(38% 0.077 40)", "oklch(50% 0.090 40)", "oklch(62% 0.094 40)", "oklch(74% 0.077 40)", "oklch(86% 0.055 40)", "oklch(95% 0.026 40)"]
+      },
+      "focus": {
+        "role": "secondary",
+        "displayName": "Terracota de foco",
+        "tonalRamp": ["oklch(15% 0.034 39)", "oklch(26% 0.061 39)", "oklch(38% 0.086 39)", "oklch(50% 0.101 39)", "oklch(62% 0.105 39)", "oklch(74% 0.086 39)", "oklch(86% 0.061 39)", "oklch(95% 0.025 39)"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Papel rosado",
+        "tonalRamp": ["oklch(15% 0.002 345)", "oklch(26% 0.004 345)", "oklch(38% 0.006 345)", "oklch(50% 0.007 345)", "oklch(62% 0.008 345)", "oklch(74% 0.006 345)", "oklch(86% 0.004 345)", "oklch(95% 0.002 345)"]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Blanco rosado de superficie",
+        "tonalRamp": ["oklch(15% 0.002 340)", "oklch(26% 0.004 340)", "oklch(38% 0.005 340)", "oklch(50% 0.006 340)", "oklch(62% 0.007 340)", "oklch(74% 0.005 340)", "oklch(86% 0.004 340)", "oklch(95% 0.002 340)"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta ciruela",
+        "tonalRamp": ["oklch(15% 0.016 316)", "oklch(26% 0.028 316)", "oklch(38% 0.040 316)", "oklch(50% 0.047 316)", "oklch(62% 0.049 316)", "oklch(74% 0.040 316)", "oklch(86% 0.028 316)", "oklch(95% 0.015 316)"]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Malva de lectura secundaria",
+        "tonalRamp": ["oklch(15% 0.014 322)", "oklch(26% 0.024 322)", "oklch(38% 0.035 322)", "oklch(50% 0.041 322)", "oklch(62% 0.042 322)", "oklch(74% 0.035 322)", "oklch(86% 0.024 322)", "oklch(95% 0.013 322)"]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Malva claro de filete",
+        "tonalRamp": ["oklch(15% 0.008 328)", "oklch(26% 0.015 328)", "oklch(38% 0.021 328)", "oklch(50% 0.024 328)", "oklch(62% 0.025 328)", "oklch(74% 0.021 328)", "oklch(86% 0.015 328)", "oklch(95% 0.008 328)"]
+      },
+      "control-line": {
+        "role": "neutral",
+        "displayName": "Malva de borde de control",
+        "tonalRamp": ["oklch(15% 0.016 318)", "oklch(26% 0.029 318)", "oklch(38% 0.041 318)", "oklch(50% 0.048 318)", "oklch(62% 0.050 318)", "oklch(74% 0.041 318)", "oklch(86% 0.029 318)", "oklch(95% 0.015 318)"]
+      },
+      "on-dark-muted": {
+        "role": "neutral",
+        "displayName": "Lavanda clara de texto sobre ciruela",
+        "tonalRamp": ["oklch(15% 0.007 323)", "oklch(26% 0.012 323)", "oklch(38% 0.018 323)", "oklch(50% 0.021 323)", "oklch(62% 0.021 323)", "oklch(74% 0.018 323)", "oklch(86% 0.012 323)", "oklch(95% 0.006 323)"]
+      },
+      "feedback-correct": {
+        "role": "tertiary",
+        "displayName": "Salvia de acierto",
+        "tonalRamp": ["oklch(15% 0.005 145)", "oklch(26% 0.010 145)", "oklch(38% 0.014 145)", "oklch(50% 0.016 145)", "oklch(62% 0.017 145)", "oklch(74% 0.014 145)", "oklch(86% 0.010 145)", "oklch(95% 0.005 145)"]
+      },
+      "feedback-correct-border": {
+        "role": "tertiary",
+        "displayName": "Salvia de borde de acierto",
+        "tonalRamp": ["oklch(15% 0.017 150)", "oklch(26% 0.031 150)", "oklch(38% 0.044 150)", "oklch(50% 0.052 150)", "oklch(62% 0.054 150)", "oklch(74% 0.044 150)", "oklch(86% 0.031 150)", "oklch(95% 0.016 150)"]
+      },
+      "feedback-revise": {
+        "role": "secondary",
+        "displayName": "Durazno suave de revisión",
+        "tonalRamp": ["oklch(15% 0.008 46)", "oklch(26% 0.015 46)", "oklch(38% 0.021 46)", "oklch(50% 0.024 46)", "oklch(62% 0.025 46)", "oklch(74% 0.021 46)", "oklch(86% 0.015 46)", "oklch(95% 0.008 46)"]
+      },
+      "feedback-revise-border": {
+        "role": "secondary",
+        "displayName": "Terracota de borde de revisión",
+        "tonalRamp": ["oklch(15% 0.026 42)", "oklch(26% 0.048 42)", "oklch(38% 0.067 42)", "oklch(50% 0.079 42)", "oklch(62% 0.082 42)", "oklch(74% 0.067 42)", "oklch(86% 0.048 42)", "oklch(95% 0.025 42)"]
+      }
+    },
+    "typographyMeta": {
+      "display": {"displayName": "Título de portada", "purpose": "Título en dos líneas, con remate durazno."},
+      "headline": {"displayName": "Titular editorial", "purpose": "Títulos de escena, preguntas y encabezados de sección."},
+      "body": {"displayName": "Lectura", "purpose": "Introducciones, notas y explicaciones."},
+      "label": {"displayName": "Etiqueta de navegación", "purpose": "Temas de la cabecera y acceso a referencias."},
+      "label-action": {"displayName": "Etiqueta de acción", "purpose": "Inicio, avance, comprobación y acciones secundarias."},
+      "caption": {"displayName": "Pie de foto", "purpose": "Identifica la escena como ilustrativa."}
+    },
+    "shadows": [
+      {"name": "nota-sobre-foto", "value": "0 4px 18px #34223e38", "purpose": "Levanta la cápsula de observación sobre la portada."},
+      {"name": "aro-marcador", "value": "0 0 0 4px #573d6770", "purpose": "Separa el marcador de la imagen; el foco usa un halo ciruela profundo de 7 px."},
+      {"name": "dialogo", "value": "0 18px 60px #34223e50", "purpose": "Eleva la hoja modal sobre el velo ciruela translúcido."},
+      {"name": "opcion-seleccionada", "value": "inset 0 0 0 1px var(--primary, #573d67)", "purpose": "Refuerza el borde del botón seleccionado."}
+    ],
+    "motion": [
+      {"name": "curva", "value": "cubic-bezier(.2,.7,.2,1)", "purpose": "Curva compartida por transiciones y entradas."},
+      {"name": "estado", "value": "200ms", "purpose": "Cambios de fondo y borde, índice y giro del acordeón."},
+      {"name": "subrayado", "value": "220ms", "purpose": "Despliega el subrayado de navegación desde la izquierda."},
+      {"name": "entrada-dialogo", "value": "240ms", "purpose": "Combina opacidad y un desplazamiento inicial de .55rem."},
+      {"name": "revelar-nota", "value": "280ms", "purpose": "Abre la tarjeta de higiene con un giro breve desde el borde superior."},
+      {"name": "pulso-marcador", "value": "800ms", "purpose": "Dos ciclos alternos por marcador, con retrasos de 0, 160 y 320 ms."},
+      {"name": "movimiento-reducido", "value": "prefers-reduced-motion: reduce", "purpose": "Desactiva todas las animaciones y transiciones."}
+    ],
+    "breakpoints": [
+      {"name": "cabecera-e-indice", "value": "800px"},
+      {"name": "lectura-apilada", "value": "580px"}
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón durazno",
+      "kind": "button",
+      "refersTo": "button-accent",
+      "description": "Acción de entrada o contraste sobre un bloque ciruela.",
+      "html": "<div class=\"ds-accent-context\"><button type=\"button\" class=\"ds-accent\">Iniciar el recorrido <svg width=\"17\" height=\"16\" viewBox=\"0 0 17 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M0 8h15m-5-5 5 5-5 5\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg></button></div>",
+      "css": ".ds-accent-context { background: var(--primary, #573d67); padding: .8rem; } .ds-accent { display: inline-flex; align-items: center; justify-content: center; gap: .8rem; min-height: 3rem; padding: .62rem 1.15rem; border: 1px solid transparent; border-radius: 5px; background: var(--accent, #f4bb9f); color: var(--primary-deep, #34223e); font: 750 .9rem/1.32 var(--reading, system-ui, sans-serif); cursor: pointer; transition: background .2s var(--ease, cubic-bezier(.2,.7,.2,1)); } .ds-accent:hover { background: var(--accent-hover, #ffd3bd); } .ds-accent:focus-visible { outline: 3px solid var(--accent, #f4bb9f); outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-accent { transition: none; } }"
+    },
+    {
+      "name": "Botón ciruela",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "Avanza por el recorrido o comprueba una actividad.",
+      "html": "<button type=\"button\" class=\"ds-dark\">Continuar <svg width=\"17\" height=\"16\" viewBox=\"0 0 17 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M0 8h15m-5-5 5 5-5 5\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg></button>",
+      "css": ".ds-dark { display: inline-flex; align-items: center; justify-content: center; gap: .8rem; min-height: 3rem; padding: .62rem 1.15rem; border: 1px solid transparent; border-radius: 5px; background: var(--primary, #573d67); color: var(--surface, #fffafd); font: 750 .9rem/1.32 var(--reading, system-ui, sans-serif); cursor: pointer; transition: background .2s var(--ease, cubic-bezier(.2,.7,.2,1)); } .ds-dark:hover:not(:disabled) { background: var(--primary-hover, #694f78); } .ds-dark:disabled { opacity: .55; cursor: not-allowed; } .ds-dark:focus-visible { outline: 3px solid var(--focus, #934a31); outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-dark { transition: none; } }"
+    },
+    {
+      "name": "Botón de contorno",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Acción secundaria para retroceder, deshacer o reiniciar.",
+      "html": "<button type=\"button\" class=\"ds-outline\"><svg width=\"17\" height=\"16\" viewBox=\"0 0 17 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M17 8H2m5-5L2 8l5 5\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg> Anterior</button>",
+      "css": ".ds-outline { display: inline-flex; align-items: center; justify-content: center; gap: .8rem; min-height: 3rem; padding: .62rem 1.15rem; border: 1px solid var(--control-line, #9983a0); border-radius: 5px; background: transparent; color: var(--ink, #301f37); font: 750 .9rem/1.32 var(--reading, system-ui, sans-serif); cursor: pointer; transition: background .2s var(--ease, cubic-bezier(.2,.7,.2,1)), border-color .2s var(--ease, cubic-bezier(.2,.7,.2,1)); } .ds-outline:hover:not(:disabled) { background: var(--selected, #eee4f4); border-color: var(--primary, #573d67); } .ds-outline:disabled { opacity: .55; cursor: not-allowed; } .ds-outline:focus-visible { outline: 3px solid var(--focus, #934a31); outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-outline { transition: none; } }"
+    },
+    {
+      "name": "Acceso a referencias",
+      "kind": "button",
+      "refersTo": "button-references",
+      "description": "Control de contorno ligero con icono de documento en la cabecera.",
+      "html": "<button type=\"button\" class=\"ds-ref\" aria-haspopup=\"dialog\">Referencias <svg width=\"14\" height=\"16\" viewBox=\"0 0 14 16\" fill=\"none\" aria-hidden=\"true\"><rect x=\"1\" y=\".75\" width=\"12\" height=\"14.5\" rx=\"2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"M3.5 5h7m-7 3h7\" stroke=\"currentColor\"/></svg></button>",
+      "css": ".ds-ref { display: inline-flex; align-items: center; gap: .6rem; min-height: 2.75rem; padding: .4rem .85rem; border: 1px solid var(--control-line, #9983a0); border-radius: 5px; background: transparent; color: var(--ink, #301f37); font: 700 .87rem/1.6 var(--reading, system-ui, sans-serif); white-space: nowrap; cursor: pointer; } .ds-ref:hover { border-color: var(--primary, #573d67); background: var(--selected, #eee4f4); } .ds-ref:focus-visible { outline: 3px solid var(--focus, #934a31); outline-offset: 4px; } @media (max-width: 580px) { .ds-ref { font-size: .81rem; } }"
+    },
+    {
+      "name": "Navegación de fases",
+      "kind": "nav",
+      "refersTo": "phase-current",
+      "description": "Centra las fases y señala la actual con lavanda y filete ciruela; en móvil omite las cifras.",
+      "html": "<nav class=\"ds-phases\" aria-label=\"Fases del capítulo\"><a href=\"#cuidado/explorar\"><span aria-hidden=\"true\">1.1</span> Explorar</a><a href=\"#cuidado/aplicar\" aria-current=\"step\"><span aria-hidden=\"true\">1.2</span> Aplicar</a><a href=\"#cuidado/comprobar\"><span aria-hidden=\"true\">1.3</span> Comprobar</a></nav>",
+      "css": ".ds-phases { display: flex; width: fit-content; max-width: 100%; margin-inline: auto; border-bottom: 1px solid var(--line, #cfc0ce); font: 730 .9rem/1.6 var(--reading, system-ui, sans-serif); } .ds-phases a { padding: .65rem clamp(.55rem, 2vw, 1.3rem); border-bottom: 2px solid transparent; text-decoration: none; color: var(--muted, #655268); } .ds-phases a[aria-current] { background: var(--selected, #eee4f4); color: var(--ink, #301f37); border-color: var(--primary, #573d67); } .ds-phases a:hover { color: var(--ink, #301f37); text-decoration: underline; } .ds-phases a:focus-visible { outline: 3px solid var(--focus, #934a31); outline-offset: 4px; } .ds-phases span { margin-right: .25rem; color: var(--accent-ink, #85452f); font-variant-numeric: tabular-nums; } @media (max-width: 580px) { .ds-phases { width: 100%; } .ds-phases a { flex: 1; text-align: center; padding-inline: .3rem; font-size: .83rem; } .ds-phases span { display: none; } }"
+    },
+    {
+      "name": "Cápsula de observación",
+      "kind": "custom",
+      "refersTo": "photo-note",
+      "description": "Acceso a la pregunta de portada sobre la fotografía.",
+      "html": "<button type=\"button\" class=\"ds-note\" aria-haspopup=\"dialog\"><span class=\"ds-note-plus\" aria-hidden=\"true\">+</span><span>Observa la escena</span></button>",
+      "css": ".ds-note { display: inline-flex; align-items: center; gap: .65rem; padding: .34rem .82rem .34rem .35rem; border: 0; border-radius: 2rem; background: var(--surface, #fffafd); color: var(--primary-deep, #34223e); font: 750 .87rem/1.6 var(--reading, system-ui, sans-serif); box-shadow: 0 4px 18px #34223e38; cursor: pointer; } .ds-note-plus { display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--accent, #f4bb9f); font-size: 1.28rem; font-weight: 800; line-height: 1; } .ds-note:hover .ds-note-plus { background: var(--accent-hover, #ffd3bd); } .ds-note:focus-visible { outline: 3px solid var(--surface, #fffafd); outline-offset: 4px; box-shadow: 0 0 0 7px var(--primary-deep, #34223e); }"
+    },
+    {
+      "name": "Marcadores numerados",
+      "kind": "custom",
+      "refersTo": "pin",
+      "description": "Numeración en durazno y variante ciruela para una nota ya vista.",
+      "html": "<div class=\"ds-pins\"><button type=\"button\" class=\"ds-pin\" aria-label=\"Nota 1: Una escena de almuerzo\" aria-haspopup=\"dialog\">1</button><button type=\"button\" class=\"ds-pin ds-pin-visited\" aria-label=\"Nota 2: Cuándo ofrecer ayuda (vista)\" aria-haspopup=\"dialog\">2</button></div>",
+      "css": ".ds-pins { display: flex; gap: 1rem; padding: .65rem; } .ds-pin { display: grid; place-items: center; width: 2.85rem; height: 2.85rem; border: 2px solid var(--surface, #fffafd); border-radius: 50%; background: var(--accent, #f4bb9f); color: var(--primary-deep, #34223e); font: 800 1rem/1 var(--reading, system-ui, sans-serif); box-shadow: 0 0 0 4px #573d6770; cursor: pointer; animation: ds-annotate .8s var(--ease, cubic-bezier(.2,.7,.2,1)) 2 alternate both; } .ds-pin:hover { background: var(--accent-hover, #ffd3bd); } .ds-pin.ds-pin-visited { background: var(--primary, #573d67); color: var(--surface, #fffafd); animation-delay: .16s; } .ds-pin:focus-visible { outline: 3px solid var(--surface, #fffafd); outline-offset: 4px; box-shadow: 0 0 0 7px var(--primary-deep, #34223e); } @keyframes ds-annotate { to { box-shadow: 0 0 0 10px #f4bb9fa6; } } @media (prefers-reduced-motion: reduce) { .ds-pin { animation: none; } }"
+    },
+    {
+      "name": "Tarjeta de práctica",
+      "kind": "card",
+      "refersTo": "exercise",
+      "description": "Pregunta de comprobación con contador y opción seleccionada.",
+      "html": "<section class=\"ds-exercise\" aria-label=\"Preguntas de comprobación\"><div class=\"ds-exercise-meta\"><span>Verdadero o falso</span><span>Pregunta 1 de 5</span></div><h2>El cuidado interrumpe momentáneamente el trabajo pedagógico para atender las necesidades físicas.</h2><div class=\"ds-options\"><button type=\"button\" class=\"ds-option\" aria-pressed=\"false\"><span class=\"ds-letter\" aria-hidden=\"true\">A</span>Verdadero</button><button type=\"button\" class=\"ds-option\" aria-pressed=\"true\"><span class=\"ds-letter\" aria-hidden=\"true\">B</span>Falso</button></div></section>",
+      "css": ".ds-exercise { padding: clamp(1rem, 3.5vw, 2.1rem); border: 1px solid var(--line, #cfc0ce); border-radius: 7px; background: var(--surface, #fffafd); color: var(--ink, #301f37); font: 1rem/1.6 var(--reading, system-ui, sans-serif); } .ds-exercise-meta { display: flex; justify-content: space-between; gap: .5rem; border-bottom: 1px solid var(--line, #cfc0ce); padding-bottom: .52rem; margin-bottom: 1rem; color: var(--muted, #655268); font-size: .82rem; font-weight: 750; font-variant-numeric: tabular-nums; } .ds-exercise h2 { margin: 0; max-width: 43ch; font: 750 clamp(1.25rem, 2.7vw, 1.95rem)/1.06 var(--display, Bricolage, 'Trebuchet MS', sans-serif); letter-spacing: -.027em; text-wrap: pretty; } .ds-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; margin-top: 1.05rem; } .ds-option { display: flex; align-items: flex-start; gap: .65rem; min-height: 2.9rem; border: 1px solid var(--control-line, #9983a0); border-radius: 5px; background: var(--surface, #fffafd); color: inherit; text-align: left; padding: .68rem .75rem; font: inherit; line-height: 1.45; cursor: pointer; } .ds-option:hover:not([aria-disabled='true']), .ds-option[aria-pressed='true'] { background: var(--selected, #eee4f4); border-color: var(--primary, #573d67); } .ds-option[aria-pressed='true'] { box-shadow: inset 0 0 0 1px var(--primary, #573d67); } .ds-option:focus-visible { outline: 3px solid var(--focus, #934a31); outline-offset: 4px; } .ds-letter { display: grid; place-items: center; flex: none; min-width: 1.45rem; height: 1.45rem; border-radius: 3px; background: var(--selected, #eee4f4); color: var(--primary, #573d67); font-size: .79rem; font-weight: 800; } .ds-option[aria-pressed='true'] .ds-letter { color: var(--surface, #fffafd); background: var(--primary, #573d67); }"
+    },
+    {
+      "name": "Retroalimentación de práctica",
+      "kind": "custom",
+      "refersTo": "feedback-correct",
+      "description": "Acierto en salvia y revisión en durazno suave; ambos explican la decisión con texto.",
+      "html": "<div aria-live=\"polite\"><div class=\"ds-feedback\"><strong>Respuesta acertada</strong><p>Alimentar, asear y consolar son oportunidades de aprendizaje y vínculo.</p></div><div class=\"ds-feedback ds-revise\"><strong>Revisa el orden</strong><p>Comprueba que el espacio y los materiales estén listos antes de dar indicaciones.</p></div></div>",
+      "css": ".ds-feedback { border: 1px solid var(--feedback-correct-border, #7a9b80); border-radius: 5px; margin-top: 1rem; padding: .75rem .9rem; background: var(--feedback-correct, #e4eee4); color: var(--ink, #301f37); font: 1rem/1.6 var(--reading, system-ui, sans-serif); } .ds-feedback p { margin: .18rem 0 0; max-width: 70ch; } .ds-revise { background: var(--feedback-revise, #fce8df); border-color: var(--feedback-revise-border, #bc8069); }"
+    },
+    {
+      "name": "Diálogo de observación",
+      "kind": "custom",
+      "refersTo": "dialog",
+      "description": "Hoja modal para ampliar una observación, con cierre circular; la muestra representa el diálogo abierto.",
+      "html": "<dialog open class=\"ds-dialog\" aria-labelledby=\"ds-dialog-title\"><form method=\"dialog\"><button class=\"ds-close\" aria-label=\"Cerrar diálogo\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 15 15\" fill=\"none\" aria-hidden=\"true\"><path d=\"m2.5 2.5 10 10m0-10-10 10\" stroke=\"currentColor\" stroke-width=\"2\"/></svg></button></form><h2 id=\"ds-dialog-title\">¿Qué puede aprender un niño mientras lo cuidan?</h2><p>Anticipar el gesto con palabras, esperar su respuesta y ofrecerle el paño para que participe son tres decisiones pequeñas que pueden cambiar la experiencia.</p></dialog>",
+      "css": ".ds-dialog { position: relative; box-sizing: border-box; margin: 0 auto; width: 100%; max-width: min(37.5rem, calc(100% - 2rem)); max-height: calc(100dvh - 2rem); overflow: auto; padding: 3.45rem clamp(1.2rem, 5vw, 2.65rem) 2rem; border: 1px solid var(--line, #cfc0ce); border-radius: 9px; background: var(--surface, #fffafd); color: var(--ink, #301f37); box-shadow: 0 18px 60px #34223e50; font: 1rem/1.6 var(--reading, system-ui, sans-serif); } .ds-dialog::backdrop { background: #34223eb8; } .ds-dialog[open] { animation: ds-dialog-in .24s var(--ease, cubic-bezier(.2,.7,.2,1)); } .ds-dialog h2 { margin: 0; font: 750 clamp(1.65rem, 4.5vw, 2.5rem)/1.06 var(--display, Bricolage, 'Trebuchet MS', sans-serif); letter-spacing: -.027em; text-wrap: balance; } .ds-dialog p { margin: .8rem 0 0; } .ds-close { position: absolute; top: .55rem; right: .65rem; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--control-line, #9983a0); border-radius: 50%; background: var(--selected, #eee4f4); color: inherit; cursor: pointer; } .ds-close:hover { background: var(--accent, #f4bb9f); } .ds-close:focus-visible { outline: 3px solid var(--focus, #934a31); outline-offset: 4px; } @keyframes ds-dialog-in { from { opacity: .8; transform: translateY(.55rem); } } @media (prefers-reduced-motion: reduce) { .ds-dialog[open] { animation: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Cuaderno fotográfico de observación",
+    "overview": "La fotografía sitúa la mirada en un gesto de cuidado. Los marcadores y las notas invitan a detenerse, leer la escena y preguntarse qué intención pedagógica hay detrás del gesto.\n\nEl papel rosado, los filetes finos y los pies de foto discretos dan al recorrido el ritmo de un cuaderno. La ciruela sostiene los títulos compactos y el durazno señala dónde empezar y dónde mirar. En interiores, las fases y los encabezados comparten eje con los bloques de lectura y práctica.",
+    "keyCharacteristics": [
+      "Fotografías de rutinas cotidianas con un gesto de cuidado legible.",
+      "Jerarquía editorial de títulos compactos y texto de lectura abierto.",
+      "Anotaciones numeradas con acceso desde la foto y desde una guía textual."
+    ],
+    "rules": [],
+    "dos": [
+      "Conservar el gesto relevante dentro del recorte de cada fotografía, también en móvil.",
+      "Mantener sincronizados el número del marcador y su nota en la guía textual.",
+      "Identificar selección, visita y resultado con señales además del color.",
+      "Usar los logos de CECAR en sus variantes para fondo claro y oscuro y el favicon del proyecto."
+    ],
+    "donts": [
+      "Sustituir las fotografías de las escenas por ilustraciones vectoriales.",
+      "Aplicar sombras a todas las tarjetas; el papel, los filetes y el tono organizan la lectura."
+    ]
+  }
+}
