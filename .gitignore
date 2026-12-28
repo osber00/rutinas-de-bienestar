@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.*
+docs/
+.impeccable/review/
+.impeccable/mocks/
+.playwright-mcp/
